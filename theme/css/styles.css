@@ -4,13 +4,13 @@
 /* General stuff. */
 
 body {
-    width: 800px;
+    width: 650px;
 }
 
 html { /* This stuff is for the sticky footer. */
     min-height:100%;
     position:relative;
-    font-size: 18px;
+    font-size: 16px;
     -webkit-font-smoothing: antialiased;
 }
 
@@ -24,7 +24,6 @@ body {
 
 .sitebanner {
     position: relative;
-    font-size: 18;
     padding-top: 50px;
     padding-bottom: 50px;
     
@@ -228,7 +227,7 @@ sub {
 
 .codehilite, .highlight { /* Put code blocks in the right place. */
     background-color:#fefefe;
-    width: 800px;
+    width: 100%;
     margin: 0 0 0 0;
     margin-bottom: 20px;
     overflow: auto;
